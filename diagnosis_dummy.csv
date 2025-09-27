@@ -1,0 +1,1025 @@
+demam,batuk,nyeri_kepala,lemas,nyeri_otot,diagnosis
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
+0,0,0,0,0,Sehat
+0,0,0,0,1,Sehat
+0,0,0,1,0,Sehat
+0,0,0,1,1,Sehat
+0,0,1,0,0,Migraine
+0,0,1,0,1,Migraine
+0,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+0,1,0,0,0,Batuk Biasa
+0,1,0,0,1,Batuk Biasa
+0,1,0,1,0,Batuk Biasa
+0,1,0,1,1,Batuk Biasa
+0,1,1,0,0,Batuk Biasa
+0,1,1,0,1,Batuk Biasa
+0,1,1,1,0,Batuk Biasa
+0,1,1,1,1,Batuk Biasa
+1,0,0,0,0,Sehat
+1,0,0,0,1,Sehat
+1,0,0,1,0,Sehat
+1,0,0,1,1,Dengue
+1,0,1,0,0,Sehat
+1,0,1,0,1,Sehat
+1,0,1,1,0,Sehat
+1,0,1,1,1,Dengue
+1,1,0,0,0,Sehat
+1,1,0,0,1,Sehat
+1,1,0,1,0,Sehat
+1,1,0,1,1,Influenza
+1,1,1,0,0,Covid-19
+1,1,1,0,1,Covid-19
+1,1,1,1,0,Covid-19
+1,1,1,1,1,Influenza
